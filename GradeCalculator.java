@@ -1,9 +1,7 @@
 public class GradeCalculator {
-    public double calculateAverage(int[] marks) {
+    public double average(int[] marks) {
         int sum = 0;
-        for (int m : marks) {
-            sum += m;
-        }
+        for (int m : marks) sum += m;
         return (double) sum / marks.length;
     }
 }
